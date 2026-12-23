@@ -1,0 +1,30 @@
+# Python & virtual environments
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv/
+
+# Node / frontend builds
+node_modules/
+web/dist/
+slidev-deck/dist/
+slidev-deck/preview/
+
+# OS / editor artifacts
+.DS_Store
+*.log
+.env
+.env.*
+
+# Large raw datasets & model weights (reproducible via src/data.py & Colab scripts)
+data/
+outputs/checkpoints/
+
+# Legacy exports & local course reports
+slides/
+outputs/preview/
+*_实验报告*.docx
+*_实验报告*.ipynb

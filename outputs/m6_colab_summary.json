@@ -1,0 +1,182 @@
+{
+  "gpu": "Tesla T4",
+  "M4_teacher_test": {
+    "accuracy": 0.8132,
+    "balanced_accuracy": 0.8726,
+    "macro_f1": 0.8797,
+    "mitotic_recall": 0.9255,
+    "mean_cyclic_error": 0.1888,
+    "macro_auc": 0.9734,
+    "cells_per_sec": 1894.4,
+    "per_class_recall": {
+      "G1": 0.8628,
+      "S": 0.7749,
+      "G2": 0.7682,
+      "Prophase": 0.8022,
+      "Metaphase": 0.9,
+      "Anaphase": 1.0,
+      "Telophase": 1.0
+    },
+    "per_class_f1": {
+      "G1": 0.8827,
+      "S": 0.6992,
+      "G2": 0.8265,
+      "Prophase": 0.8022,
+      "Metaphase": 0.9474,
+      "Anaphase": 1.0,
+      "Telophase": 1.0
+    }
+  },
+  "M6a_LabelFree_ResNet18_test": {
+    "accuracy": 0.7814,
+    "balanced_accuracy": 0.7711,
+    "macro_f1": 0.7464,
+    "mitotic_recall": 0.7791,
+    "mean_cyclic_error": 0.2227,
+    "macro_auc": 0.9658,
+    "cells_per_sec": 1872.9,
+    "per_class_recall": {
+      "G1": 0.9051,
+      "S": 0.7046,
+      "G2": 0.6713,
+      "Prophase": 0.5165,
+      "Metaphase": 0.6,
+      "Anaphase": 1.0,
+      "Telophase": 1.0
+    },
+    "per_class_f1": {
+      "G1": 0.8758,
+      "S": 0.6477,
+      "G2": 0.7746,
+      "Prophase": 0.6267,
+      "Metaphase": 0.5,
+      "Anaphase": 0.8,
+      "Telophase": 1.0
+    }
+  },
+  "M6_LabelFree_KD_ResNet18_test": {
+    "accuracy": 0.8101,
+    "balanced_accuracy": 0.7135,
+    "macro_f1": 0.7475,
+    "mitotic_recall": 0.6478,
+    "mean_cyclic_error": 0.1926,
+    "macro_auc": 0.972,
+    "cells_per_sec": 1893.6,
+    "per_class_recall": {
+      "G1": 0.8586,
+      "S": 0.7417,
+      "G2": 0.8031,
+      "Prophase": 0.7912,
+      "Metaphase": 0.3,
+      "Anaphase": 0.5,
+      "Telophase": 1.0
+    },
+    "per_class_f1": {
+      "G1": 0.8818,
+      "S": 0.6907,
+      "G2": 0.8305,
+      "Prophase": 0.7347,
+      "Metaphase": 0.4286,
+      "Anaphase": 0.6667,
+      "Telophase": 1.0
+    }
+  },
+  "M6_LabelFree_KD_ResNet18_tta4_test": {
+    "accuracy": 0.8136,
+    "balanced_accuracy": 0.7849,
+    "macro_f1": 0.8054,
+    "mitotic_recall": 0.7701,
+    "mean_cyclic_error": 0.1888,
+    "macro_auc": 0.9744,
+    "cells_per_sec": 472.3,
+    "per_class_recall": {
+      "G1": 0.8623,
+      "S": 0.7409,
+      "G2": 0.8109,
+      "Prophase": 0.7802,
+      "Metaphase": 0.3,
+      "Anaphase": 1.0,
+      "Telophase": 1.0
+    },
+    "per_class_f1": {
+      "G1": 0.8803,
+      "S": 0.6932,
+      "G2": 0.8391,
+      "Prophase": 0.7634,
+      "Metaphase": 0.4615,
+      "Anaphase": 1.0,
+      "Telophase": 1.0
+    }
+  },
+  "virtual_stain_metrics": {
+    "mean_psnr_db": 33.35,
+    "mean_pearson_r": 0.9911,
+    "mean_mae": 0.0095,
+    "fg_mask_threshold": 0.05,
+    "fg_psnr_db": 25.12,
+    "fg_pearson_r": 0.9795,
+    "fg_mae": 0.0447,
+    "baseline_bfdf_full_r": 0.1425,
+    "baseline_bfdf_fg_r": 0.3803,
+    "baseline_bfdf_fg_mae": 0.2321
+  },
+  "train_time_sec": {
+    "M6a": 671.1,
+    "M6_KD": 1612.8
+  },
+  "M6_stage1_test": {
+    "accuracy": 0.8004,
+    "balanced_accuracy": 0.6831,
+    "macro_f1": 0.7366,
+    "mitotic_recall": 0.6093,
+    "mean_cyclic_error": 0.2041,
+    "macro_auc": 0.9672,
+    "cells_per_sec": 1898.8,
+    "per_class_recall": {
+      "G1": 0.9088,
+      "S": 0.7138,
+      "G2": 0.7217,
+      "Prophase": 0.6374,
+      "Metaphase": 0.3,
+      "Anaphase": 0.5,
+      "Telophase": 1.0
+    },
+    "per_class_f1": {
+      "G1": 0.885,
+      "S": 0.6708,
+      "G2": 0.8019,
+      "Prophase": 0.703,
+      "Metaphase": 0.4286,
+      "Anaphase": 0.6667,
+      "Telophase": 1.0
+    }
+  },
+  "M6_stage1_tta4_test": {
+    "accuracy": 0.8058,
+    "balanced_accuracy": 0.778,
+    "macro_f1": 0.8162,
+    "mitotic_recall": 0.7731,
+    "mean_cyclic_error": 0.1979,
+    "macro_auc": 0.9678,
+    "cells_per_sec": 472.9,
+    "per_class_recall": {
+      "G1": 0.9172,
+      "S": 0.7231,
+      "G2": 0.7132,
+      "Prophase": 0.6923,
+      "Metaphase": 0.4,
+      "Anaphase": 1.0,
+      "Telophase": 1.0
+    },
+    "per_class_f1": {
+      "G1": 0.8887,
+      "S": 0.6763,
+      "G2": 0.8042,
+      "Prophase": 0.773,
+      "Metaphase": 0.5714,
+      "Anaphase": 1.0,
+      "Telophase": 1.0
+    }
+  },
+  "protocol_note": "Stage-1 = 22ep joint KD+VStain; Final M6 = Stage-1 + 6ep Stage-2 class-weighted KD refinement selected strictly on VAL"
+}

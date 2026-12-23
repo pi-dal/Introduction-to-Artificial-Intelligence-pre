@@ -1,0 +1,69 @@
+:root {
+  --slidev-theme-primary: #256B4B;
+  --bio-canvas: #FAFBF9;
+  --bio-ink: #18201B;
+  --bio-muted: #56655D;
+  --bio-border: #E2E8E4;
+}
+
+.slidev-layout {
+  background-color: var(--bio-canvas) !important;
+  color: var(--bio-ink) !important;
+  font-family: 'DM Sans', 'PingFang SC', 'Noto Sans CJK SC', 'Hiragino Sans GB', sans-serif;
+  padding: 2.1rem 2.8rem 2.4rem 2.8rem !important;
+}
+
+.slidev-layout h1 {
+  font-family: 'DM Sans', 'PingFang SC', 'Noto Sans CJK SC', sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.025em;
+  color: var(--bio-ink) !important;
+}
+
+.slidev-layout h2 {
+  font-size: 1.48rem !important;
+  line-height: 1.28 !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.015em;
+  color: var(--bio-ink) !important;
+  margin-bottom: 0.7rem !important;
+}
+
+.slidev-layout p,
+.slidev-layout li {
+  color: #2E3B34;
+  line-height: 1.58;
+}
+
+.slidev-layout code:not(pre code) {
+  background: #EDF2EE;
+  color: #1E4D36;
+  padding: 0.08em 0.34em;
+  border-radius: 4px;
+  font-size: 0.88em;
+}
+
+.slidev-code-wrapper,
+pre.shiki {
+  border-radius: 6px !important;
+  border: 1px solid #E2E8E4 !important;
+  background-color: #FFFFFF !important;
+  font-family: 'JetBrains Mono', Menlo, monospace !important;
+  font-size: 0.76rem !important;
+  line-height: 1.55 !important;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes slide-orbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.bio-slide-orbit {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: slide-orbit 28s linear infinite;
+}

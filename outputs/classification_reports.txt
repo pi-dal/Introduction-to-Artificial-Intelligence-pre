@@ -1,0 +1,111 @@
+=== M1_SimpleCNN_CE (single) ===
+              precision    recall  f1-score   support
+
+          G1     0.8311    0.9037    0.8659      2150
+           S     0.6491    0.5824    0.6139      1293
+          G2     0.8014    0.8008    0.8011      1290
+    Prophase     0.6600    0.3626    0.4681        91
+   Metaphase     0.0000    0.0000    0.0000        10
+    Anaphase     0.0000    0.0000    0.0000         2
+   Telophase     1.0000    0.7500    0.8571         4
+
+    accuracy                         0.7779      4840
+   macro avg     0.5631    0.4856    0.5152      4840
+weighted avg     0.7694    0.7779    0.7717      4840
+
+
+=== M2_BioCNN_Cyclic (single) ===
+              precision    recall  f1-score   support
+
+          G1     0.8998    0.8312    0.8641      2150
+           S     0.6269    0.6914    0.6576      1293
+          G2     0.8194    0.8124    0.8159      1290
+    Prophase     0.5234    0.7363    0.6119        91
+   Metaphase     0.6000    0.9000    0.7200        10
+    Anaphase     0.6667    1.0000    0.8000         2
+   Telophase     1.0000    0.7500    0.8571         4
+
+    accuracy                         0.7872      4840
+   macro avg     0.7337    0.8173    0.7609      4840
+weighted avg     0.7978    0.7872    0.7910      4840
+
+
+=== M3_CBAM_Cyclic (single) ===
+              precision    recall  f1-score   support
+
+          G1     0.8693    0.8721    0.8707      2150
+           S     0.6248    0.6698    0.6465      1293
+          G2     0.8408    0.7450    0.7900      1290
+    Prophase     0.4783    0.7253    0.5764        91
+   Metaphase     0.8000    0.8000    0.8000        10
+    Anaphase     1.0000    1.0000    1.0000         2
+   Telophase     1.0000    1.0000    1.0000         4
+
+    accuracy                         0.7814      4840
+   macro avg     0.8019    0.8303    0.8119      4840
+weighted avg     0.7890    0.7814    0.7838      4840
+
+
+=== M4_ResNet18_Cyclic (single) ===
+              precision    recall  f1-score   support
+
+          G1     0.9020    0.8474    0.8739      2150
+           S     0.6452    0.6357    0.6404      1293
+          G2     0.7858    0.8899    0.8346      1290
+    Prophase     0.9538    0.6813    0.7949        91
+   Metaphase     0.7143    1.0000    0.8333        10
+    Anaphase     1.0000    1.0000    1.0000         2
+   Telophase     1.0000    1.0000    1.0000         4
+
+    accuracy                         0.7996      4840
+   macro avg     0.8573    0.8649    0.8539      4840
+weighted avg     0.8031    0.7996    0.7996      4840
+
+
+=== M5_LabelFree_CBAM (single) ===
+              precision    recall  f1-score   support
+
+          G1     0.8784    0.8470    0.8624      2150
+           S     0.6182    0.6411    0.6295      1293
+          G2     0.7930    0.7512    0.7715      1290
+    Prophase     0.3579    0.7473    0.4840        91
+   Metaphase     0.2222    0.2000    0.2105        10
+    Anaphase     1.0000    1.0000    1.0000         2
+   Telophase     1.0000    0.7500    0.8571         4
+
+    accuracy                         0.7632      4840
+   macro avg     0.6957    0.7052    0.6879      4840
+weighted avg     0.7751    0.7632    0.7675      4840
+
+
+=== M6a_LabelFree_ResNet18 (tta4) ===
+              precision    recall  f1-score   support
+
+          G1     0.8387    0.9237    0.8792      2150
+           S     0.5976    0.6845    0.6381      1293
+          G2     0.9200    0.6504    0.7620      1290
+    Prophase     0.8333    0.5495    0.6623        91
+   Metaphase     0.5385    0.7000    0.6087        10
+    Anaphase     1.0000    1.0000    1.0000         2
+   Telophase     1.0000    1.0000    1.0000         4
+
+    accuracy                         0.7795      4840
+   macro avg     0.8183    0.7869    0.7929      4840
+weighted avg     0.7954    0.7795    0.7790      4840
+
+
+=== M6_LabelFree_KD_ResNet18 (tta4) ===
+              precision    recall  f1-score   support
+
+          G1     0.8991    0.8623    0.8803      2150
+           S     0.6513    0.7409    0.6932      1293
+          G2     0.8695    0.8109    0.8391      1290
+    Prophase     0.7474    0.7802    0.7634        91
+   Metaphase     1.0000    0.3000    0.4615        10
+    Anaphase     1.0000    1.0000    1.0000         2
+   Telophase     1.0000    1.0000    1.0000         4
+
+    accuracy                         0.8136      4840
+   macro avg     0.8810    0.7849    0.8054      4840
+weighted avg     0.8225    0.8136    0.8165      4840
+

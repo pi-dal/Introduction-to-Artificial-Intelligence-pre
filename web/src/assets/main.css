@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light;
+  --bio-glow: rgba(47, 138, 97, 0.14);
+  --bio-reticle: rgba(47, 138, 97, 0.28);
+}
+
+html.dark {
+  color-scheme: dark;
+  --bio-glow: rgba(74, 200, 144, 0.16);
+  --bio-reticle: rgba(74, 200, 144, 0.34);
+}
+
+html, body {
+  min-height: 100%;
+  caret-color: var(--un-preset-theme-colors-primary-500, #2F8A61);
+}
+
+::selection {
+  background: rgba(47, 138, 97, 0.22);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 140, 132, 0.28);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(47, 138, 97, 0.45);
+}
+
+/* 有机生命韵律：仅用于细胞周期环上的循环脉动，克制且流畅 */
+@keyframes bio-breathe {
+  0%, 100% {
+    opacity: 0.42;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.78;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes bio-orbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.bio-ring-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: bio-breathe 3.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.bio-orbit-track {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: bio-orbit 22s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bio-ring-pulse,
+  .bio-orbit-track {
+    animation: none;
+  }
+}

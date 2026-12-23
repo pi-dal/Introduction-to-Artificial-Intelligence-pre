@@ -1,0 +1,46 @@
+[project]
+name = "bbbc048-label-free-cell-cycle"
+version = "1.0.0"
+description = "Label-free live-cell mitotic cycle classification on BBBC048 via cross-modal distillation and virtual DNA staining"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Guanye Li", email = "hi@pi-dal.com" },
+    { name = "Chennan Xu" },
+    { name = "Yihan Xing" },
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "matplotlib>=3.9.0",
+    "nbformat>=5.10.0",
+    "numpy>=2.0.0",
+    "pandas>=2.2.0",
+    "pillow>=10.4.0",
+    "python-multipart>=0.0.12",
+    "scikit-learn>=1.5.0",
+    "scipy>=1.14.0",
+    "seaborn>=0.13.0",
+    "torch>=2.4.0",
+    "torchvision>=0.19.0",
+    "uvicorn>=0.32.0",
+]
+
+[project.optional-dependencies]
+export = [
+    "playwright>=1.48.0",
+    "python-pptx>=1.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.27.0",
+    "pytest>=8.3.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
