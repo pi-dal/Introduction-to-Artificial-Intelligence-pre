@@ -25,7 +25,7 @@ jobs:
           version: 10
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
       - name: Typecheck & build Vue 3 workbench
         working-directory: web
         run: |
